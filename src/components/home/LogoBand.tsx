@@ -1,9 +1,9 @@
-import anden from '../../assets/incubadoras/anden.png'
-import hoja from '../../assets/incubadoras/hoja.png'
+import andenUtn from '../../assets/incubadoras/anden-utn.png'
+import founderInstitute from '../../assets/incubadoras/founder-institute.png'
 
 const logos = [
-  { src: hoja, alt: 'Incubadora', className: 'h-14' },
-  { src: anden, alt: 'Andén', className: 'h-[30px]' },
+  { src: founderInstitute, alt: 'Founder Institute', className: 'h-14' },
+  { src: andenUtn, alt: 'Andén UTN', className: 'h-[30px]' },
 ]
 
 // Con pocos logos la banda los repite con mucho aire para que no se note.
