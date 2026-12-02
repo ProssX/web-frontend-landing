@@ -60,6 +60,6 @@ export const profiles: Profile[] = [
   },
 ]
 
-export const DEMO_LINK = '/#cta-form'
+export const DEMO_LINK = '/#diagnostico'
 export const SOLUTIONS_LINK = '/#soluciones'
 export const LOGIN_URL = 'https://app.proocess.com/login'

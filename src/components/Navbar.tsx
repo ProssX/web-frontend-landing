@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import logo from '../assets/isologotipo-coral.svg'
-import { DEMO_LINK, LOGIN_URL, SOLUTIONS_LINK, profiles, solutions } from '../data/catalog'
+import { LOGIN_URL, SOLUTIONS_LINK, profiles, solutions } from '../data/catalog'
 import { Lockup, StatusBadge } from './ui'
 
 type Menu = 'soluciones' | 'perfiles' | null
@@ -129,12 +129,6 @@ export default function Navbar() {
           </button>
           <Link to="/empresa" className={taskClass(pathname === '/empresa')}>Empresa</Link>
           <a href={LOGIN_URL} className={taskClass(false)}>Ingresar</a>
-          <Link
-            to={DEMO_LINK}
-            className="ml-3 whitespace-nowrap rounded-md border border-coral bg-coral px-4 py-2 text-sm font-semibold text-cream-light transition-[background-color,border-color] duration-150 hover:border-coral-strong hover:bg-coral-strong"
-          >
-            Agendá una demo
-          </Link>
         </nav>
 
         {/* Botón de menú — mobile */}
@@ -202,9 +196,6 @@ export default function Navbar() {
             <div className="my-3 border-t border-ink/10" />
             <Link to="/empresa" className={mobileItem}>Empresa</Link>
             <a href={LOGIN_URL} className={mobileItem}>Ingresar</a>
-            <Link to={DEMO_LINK} className="mt-3 block rounded-md bg-coral px-4 py-3 text-center text-sm font-semibold text-cream-light transition-colors hover:bg-coral-strong">
-              Agendá una demo
-            </Link>
           </div>
         </nav>
       )}
